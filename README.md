@@ -179,30 +179,7 @@ Components of opoSqueue:
 
 ## 4. Contributing and support
 
-If you find a bug, want to request a feature, or would like to contribute, here is the best way to help:
-
-- **Bug reports**
-  - Describe the exact steps to reproduce the issue.
-  - Include the operating system and Python version.
-  - Attach any error messages, stack traces, or screenshots.
-
-- **Feature requests**
-  - Explain the desired behavior and why it would be useful.
-  - Give an example of how you would use the feature.
-
-- **Contributions**
-  - Feel free to open a pull request on GitHub with a fix or enhancement.
-  - Keep changes small and focused.
-  - Add comments in the code and update the README if you change behavior.
-
-- **Opening a GitHub issue**
-  - Go to the repository page on GitHub: `https://github.com/flavialeotta/opoSqueue`
-  - Click the `Issues` tab.
-  - Click `New issue`.
-  - Choose the appropriate template or enter a short title.
-  - Describe the problem or request, include steps to reproduce, and attach any error output or screenshots.
-
-If you do not want to use GitHub issues, you can contact me directly by email (see below).
+If you find a bug, want to request a feature, or would like to contribute, feel free to fork the repository and open Issues. If you do not want to use GitHub issues, you can contact me directly by email (see below).
 
 ## 5. Possible problems
 
